@@ -1,5 +1,5 @@
 📝 AI Documentor
-An automated, AI-powered tool designed to generate, format, and maintain high-quality documentation for your codebase and project files.
+An automated, AI-powered tool designed to generate, format, and maintain high-quality documentation for your codebase and project files. 
 📑 Table of Contents
 Overview
 Features
