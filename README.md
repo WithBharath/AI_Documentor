@@ -11,7 +11,7 @@ Usage
 Configuration
 Project Structure
 Contributing
-License
+License 
 🔍 Overview
 AI Documentor scans your codebase, analyzes functions, modules, and structure, and automatically produces comprehensive documentation (like API references, JSDoc/Docstrings, and README.md updates). Say goodbye to outdated docs and manual writing!
 ✨ Features
