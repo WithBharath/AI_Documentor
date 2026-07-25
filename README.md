@@ -4,7 +4,7 @@ An automated, AI-powered tool designed to generate, format, and maintain high-qu
 Overview
 Features
 Tech Stack
-Getting Started
+Getting Started 
 Prerequisites
 Installation
 Usage
